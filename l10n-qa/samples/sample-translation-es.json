@@ -1,0 +1,38 @@
+{
+  "app": {
+    "title": "Planificador de huertos Quillbit",
+    "tagline": "Planifica tus bancales de verduras temporada a temporada",
+    "welcome": "¡Bienvenido de nuevo, {nombre}!"
+  },
+  "menu": {
+    "beds": "Bancales",
+    "calendar": "Calendario de siembra",
+    "settings": " Configuración",
+    "settings": "Ajustes",
+    "help": ""
+  },
+  "beds": {
+    "count": "Tienes {count} bancales",
+    "empty": "Aún no hay bancales. Crea tu primer bancal para empezar.",
+    "delete_confirm": "¿Eliminar <b>{bed}? Esta acción no se puede deshacer.",
+    "watering": "Riega cada %s días",
+    "harvest": "{{crop} está listo para cosechar",
+    "items": "{count, plural, one {# elemento} other {# elementos}} en este bancal",
+    "progress": "El bancal %1$s está plantado al %d%%",
+    "note": "Tip: rotate crops every year.",
+    "legacy_banner": "Versión antigua"
+  },
+  "actions": {
+    "save": "Guardar",
+    "cancel": "   ",
+    "learn_more": "Más  información",
+    "retry": "Vuelve a intentarlo más tarde, cuando la conexión a internet se haya restablecido por completo y el servidor responda"
+  },
+  "footer": {
+    "copyright": "© Quillbit Press. All rights reserved.\n",
+    "version": "Versión {0}"
+  },
+  "errors": {
+    "network": "No se pudo conectar con el servidor."
+  }
+}

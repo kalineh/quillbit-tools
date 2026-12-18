@@ -1,0 +1,37 @@
+{
+  "app": {
+    "title": "Quillbit Garden Planner",
+    "tagline": "Plan your vegetable beds season by season",
+    "welcome": "Welcome back, {name}!"
+  },
+  "menu": {
+    "beds": "Garden beds",
+    "calendar": "Planting calendar",
+    "settings": "Settings",
+    "help": "Help & support"
+  },
+  "beds": {
+    "count": "You have {count} beds",
+    "empty": "No beds yet. Create your first bed to get started.",
+    "delete_confirm": "Delete <b>{bed}</b>? This cannot be undone.",
+    "watering": "Water every %d days",
+    "harvest": "{{crop}} is ready to harvest",
+    "items": "{count, plural, one {# item} other {# items}} in this bed",
+    "progress": "Bed %1$s is %2$d%% planted",
+    "note": "Tip: rotate crops every year."
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "learn_more": "Learn more",
+    "retry": "Try again later"
+  },
+  "footer": {
+    "copyright": "© Quillbit Press. All rights reserved.",
+    "version": "Version {0}"
+  },
+  "errors": {
+    "network": "Could not reach the server. Check your connection.",
+    "invalid_date": "Please enter a valid date."
+  }
+}

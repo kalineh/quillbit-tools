@@ -23,4 +23,19 @@ Each starter ZIP contains:
 
 **Free verb conjugation reference (ES, FR, DE, IT, PT):** https://quillbit-verbs.pages.dev/
 
+## Quillbit Localization QA (free, open source, MIT)
+
+Deterministic localization QA for **JSON, CSV and TSV** translation files: missing and extra keys, broken or renamed
+placeholders (`{name}`, `{{name}}`, `%s`, `%d`, `%1$s`, `{0}`, ICU), mismatched or unbalanced HTML/XML tags, duplicate keys,
+empty or whitespace-only strings, leading/trailing whitespace and double-space bugs, suspicious length ratios and
+untranslated strings.
+
+- **Source:** [`l10n-qa/`](l10n-qa/) — CLI + engine, no dependencies, Node.js 16+
+- **Download:** [Releases → quillbit-l10n-qa v1.0.0](https://github.com/kalineh/quillbit-tools/releases/tag/l10n-qa-v1.0) (`quillbit-l10n-qa-1.0.0.zip`, `.tar.gz`, `sha256sums.txt`)
+- **Free web tool (runs in your browser, files are never uploaded):** https://quillbit-verbs.pages.dev/l10n-qa/
+
+```bash
+node l10n-qa/quillbit-l10n-qa.js --source locales/en.json --translation locales/es.json
+```
+
 Only free starter files are published here.

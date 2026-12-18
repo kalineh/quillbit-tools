@@ -1,0 +1,26 @@
+key	translation
+app.title	Planificador de huertos Quillbit
+app.tagline	Planifica tus bancales de verduras temporada a temporada
+app.welcome	¡Bienvenido de nuevo, {nombre}!
+menu.beds	Bancales
+menu.calendar	Calendario de siembra
+menu.settings	 Configuración
+menu.settings	Ajustes
+menu.help	
+beds.count	Tienes {count} bancales
+beds.empty	Aún no hay bancales. Crea tu primer bancal para empezar.
+beds.delete_confirm	¿Eliminar <b>{bed}? Esta acción no se puede deshacer.
+beds.watering	Riega cada %s días
+beds.harvest	{{crop} está listo para cosechar
+beds.items	{count, plural, one {# elemento} other {# elementos}} en este bancal
+beds.progress	El bancal %1$s está plantado al %d%%
+beds.note	Tip: rotate crops every year.
+actions.save	Guardar
+actions.cancel	   
+actions.learn_more	Más  información
+actions.retry	Vuelve a intentarlo más tarde, cuando la conexión a internet se haya restablecido por completo y el servidor responda
+footer.copyright	"© Quillbit Press. All rights reserved.
+"
+footer.version	Versión {0}
+errors.network	No se pudo conectar con el servidor.
+beds.legacy_banner	Versión antigua

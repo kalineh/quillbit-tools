@@ -1,0 +1,24 @@
+key	source
+app.title	Quillbit Garden Planner
+app.tagline	Plan your vegetable beds season by season
+app.welcome	Welcome back, {name}!
+menu.beds	Garden beds
+menu.calendar	Planting calendar
+menu.settings	Settings
+menu.help	Help & support
+beds.count	You have {count} beds
+beds.empty	No beds yet. Create your first bed to get started.
+beds.delete_confirm	Delete <b>{bed}</b>? This cannot be undone.
+beds.watering	Water every %d days
+beds.harvest	{{crop}} is ready to harvest
+beds.items	{count, plural, one {# item} other {# items}} in this bed
+beds.progress	Bed %1$s is %2$d%% planted
+beds.note	Tip: rotate crops every year.
+actions.save	Save
+actions.cancel	Cancel
+actions.learn_more	Learn more
+actions.retry	Try again later
+footer.copyright	© Quillbit Press. All rights reserved.
+footer.version	Version {0}
+errors.network	Could not reach the server. Check your connection.
+errors.invalid_date	Please enter a valid date.

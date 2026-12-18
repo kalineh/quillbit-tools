@@ -1,0 +1,32 @@
+{
+  "name": "quillbit-l10n-qa",
+  "version": "1.0.0",
+  "description": "Deterministic localization QA for JSON, CSV and TSV translation files: missing keys, broken placeholders, HTML tags, duplicates, empty strings, whitespace and length anomalies.",
+  "license": "MIT",
+  "author": "Quillbit Press",
+  "type": "commonjs",
+  "bin": {
+    "quillbit-l10n-qa": "./quillbit-l10n-qa.js"
+  },
+  "main": "./l10n-qa-core.js",
+  "files": [
+    "quillbit-l10n-qa.js",
+    "l10n-qa-core.js",
+    "samples",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node test/test-engine.js && node test/test-cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kalineh/quillbit-tools.git",
+    "directory": "l10n-qa"
+  },
+  "keywords": ["localization", "l10n", "i18n", "translation", "qa", "json", "csv", "tsv", "placeholders"]
+}

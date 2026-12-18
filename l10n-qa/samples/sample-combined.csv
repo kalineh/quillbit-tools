@@ -1,0 +1,25 @@
+key,source,translation
+app.title,Quillbit Garden Planner,Planificador de huertos Quillbit
+app.tagline,Plan your vegetable beds season by season,Planifica tus bancales de verduras temporada a temporada
+app.welcome,"Welcome back, {name}!","¡Bienvenido de nuevo, {nombre}!"
+menu.beds,Garden beds,Bancales
+menu.calendar,Planting calendar,Calendario de siembra
+menu.settings,Settings, Configuración
+menu.settings,Settings,Ajustes
+menu.help,Help & support,
+beds.count,You have {count} beds,Tienes {count} bancales
+beds.empty,No beds yet. Create your first bed to get started.,Aún no hay bancales. Crea tu primer bancal para empezar.
+beds.delete_confirm,Delete <b>{bed}</b>? This cannot be undone.,¿Eliminar <b>{bed}? Esta acción no se puede deshacer.
+beds.watering,Water every %d days,Riega cada %s días
+beds.harvest,{{crop}} is ready to harvest,{{crop} está listo para cosechar
+beds.items,"{count, plural, one {# item} other {# items}} in this bed","{count, plural, one {# elemento} other {# elementos}} en este bancal"
+beds.progress,Bed %1$s is %2$d%% planted,El bancal %1$s está plantado al %d%%
+beds.note,Tip: rotate crops every year.,Tip: rotate crops every year.
+actions.save,Save,Guardar
+actions.cancel,Cancel,   
+actions.learn_more,Learn more,Más  información
+actions.retry,Try again later,"Vuelve a intentarlo más tarde, cuando la conexión a internet se haya restablecido por completo y el servidor responda"
+footer.copyright,© Quillbit Press. All rights reserved.,"© Quillbit Press. All rights reserved.
+"
+footer.version,Version {0},Versión {0}
+beds.legacy_banner,,Versión antigua

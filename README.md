@@ -38,4 +38,19 @@ untranslated strings.
 node l10n-qa/quillbit-l10n-qa.js --source locales/en.json --translation locales/es.json
 ```
 
+## Quillbit Font Inspector (free, open source, MIT)
+
+Inspect **TTF, OTF, WOFF, WOFF2 and TTC** fonts: glyph count, family/style/version, units per em and metrics, and
+**missing characters across 41 languages** (including Vietnamese precomposed letters, Turkish İ ı Ğ ğ Ş ş,
+Romanian comma-below Ș ș Ț ț, Polish, Czech, Welsh, Maltese, Azerbaijani Ə ə, Nordic and Baltic languages) plus
+currency, punctuation, symbol and arrow blocks. Text, JSON and CSV reports.
+
+- **Source:** [`font-inspector/`](font-inspector/) — CLI + engine, no dependencies, Node.js 16+
+- **Download:** [Releases → quillbit-font-inspector v1.0.0](https://github.com/kalineh/quillbit-tools/releases/tag/font-inspector-v1.0) (`quillbit-font-inspector-1.0.0.zip`, `.tar.gz`, `sha256sums.txt`)
+- **Free web tool (runs in your browser, fonts are never uploaded):** https://quillbit-verbs.pages.dev/font-inspector/
+
+```bash
+node font-inspector/quillbit-font-inspector.js MyFont-Regular.ttf --languages vi,tr,ro,pl
+```
+
 Only free starter files are published here.

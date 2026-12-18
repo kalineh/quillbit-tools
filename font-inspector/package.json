@@ -1,0 +1,31 @@
+{
+  "name": "quillbit-font-inspector",
+  "version": "1.0.0",
+  "description": "Inspect TTF, OTF, WOFF, WOFF2 and TTC fonts: glyph count, names, metrics and missing characters across 41 languages and 6 character blocks. Text, JSON and CSV reports.",
+  "license": "MIT",
+  "author": "Quillbit Press",
+  "type": "commonjs",
+  "bin": {
+    "quillbit-font-inspector": "./quillbit-font-inspector.js"
+  },
+  "main": "./font-inspector-core.js",
+  "files": [
+    "quillbit-font-inspector.js",
+    "font-inspector-core.js",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node test/test-engine.js && node test/test-cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kalineh/quillbit-tools.git",
+    "directory": "font-inspector"
+  },
+  "keywords": ["font", "ttf", "otf", "woff", "woff2", "glyph", "coverage", "language", "localization", "cmap"]
+}
